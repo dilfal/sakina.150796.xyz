@@ -67,7 +67,7 @@ window.Sakina.SureInfo = {
   63: {"l": "Medina", "t": "Descrive la doppiezza di chi dice una cosa e ne pensa un’altra; invita a non lasciare che beni e figli distolgano dal ricordo di Dio."},
   64: {"l": "", "t": "Parla di ciò che si guadagna e si perde nella vita: la famiglia e i beni come prova, e l’invito a donare e a perdonare."},
   65: {"l": "Medina", "t": "Regole sul periodo di attesa dopo la separazione, con l’invito a trattarsi con giustizia e a confidare in Dio."},
-  66: {"l": "Medina", "t": "Riguarda il comportamento in famiglia e l’invito al pentimento sincero; ricorda due donne esemplari: la moglie del faraone e Maria."},
+  66: {"l": "Medina", "t": "Riguarda il comportamento in famiglia e l’invito al pentimento sincero; ricorda due donne esemplari: Asia e Maria."},
   67: {"l": "Mecca", "t": "Contempla la sovranità di Dio sul mondo, i cieli in armonia e la creazione della vita e della morte. È una delle Sure più lette la sera."},
   68: {"l": "Mecca", "t": "Si apre con il calamo e ciò che si scrive; elogia la grandezza del carattere del Profeta e racconta degli abitanti di un giardino."},
   69: {"l": "Mecca", "t": "Parla dell’evento inevitabile e del libro delle azioni consegnato a ciascuno, a destra o a sinistra."},
@@ -112,7 +112,7 @@ window.Sakina.SureInfo = {
   108: {"l": "Mecca", "t": "La Sura più breve: un dono abbondante per il Profeta e l’invito a pregare e a offrire."},
   109: {"l": "Mecca", "t": "Distingue con chiarezza il proprio culto da quello altrui e si chiude con la pace di chi segue ciascuno la propria strada."},
   110: {"l": "Medina", "t": "Annuncia l’arrivo dell’aiuto e della vittoria e le persone che entrano a gruppi nella fede; invita a lodare e a chiedere perdono."},
-  111: {"l": "Mecca", "t": "Riguarda uno degli oppositori del Profeta e sua moglie; la fine di chi si oppone con ostilità e orgoglio."},
+  111: {"l": "Mecca", "t": "Riguarda Abu Lahab e Umm Jamil, che si opposero al Profeta; la fine di chi si oppone con ostilità e orgoglio."},
   112: {"l": "", "t": "Quattro versetti sull’unicità di Dio: Egli è uno, l’Assoluto a cui tutto si rivolge; non genera, non è generato, e nulla Gli è simile."},
   113: {"l": "", "t": "Una preghiera di rifugio presso il Signore dell’alba dal male delle creature, dalla notte e dall’invidia."},
   114: {"l": "", "t": "Una preghiera di rifugio presso il Signore degli uomini, dal sussurro che si nasconde e si ritrae."}
